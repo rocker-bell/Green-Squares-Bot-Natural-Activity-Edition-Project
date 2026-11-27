@@ -1,0 +1,43 @@
+
+name: Green Squares Bot - Natural Activity
+
+on:
+  schedule:
+    - cron: "0 8 * * *"
+    - cron: "0 14 * * *"
+    - cron: "0 20 * * *"
+
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: green-squares-training
+  cancel-in-progress: false
+
+jobs:
+  self-play:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run 10 self-play matches
+        run: python -m game.trainer
+
+      - name: Commit training data
+        run: python commit.py
+
+      - name: Display training summary
+        run: |
+          echo "Training session completed"
+          cat daily_log.txt
