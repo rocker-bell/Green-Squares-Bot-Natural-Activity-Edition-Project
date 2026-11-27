@@ -1,76 +1,139 @@
 
-import subprocess
 import json
-import os
-from datetime import datetime, timezone, date
+import subprocess
+from datetime import datetime, timezone
+from pathlib import Path
 
-def git(*args):
+ROOT = Path(__file__).resolve().parent
+
+
+def git(*args, check=True):
     return subprocess.run(
         ["git", *args],
-        check=True,
+        cwd=ROOT,
+        check=check,
         capture_output=True,
         text=True
     )
 
+
 def read_json(path):
-    with open(path, encoding="utf-8") as f:
-        return json.load(f)
+    full_path = ROOT / path
+
+    if not full_path.exists():
+        raise FileNotFoundError(f"Missing file: {path}")
+
+    with full_path.open("r", encoding="utf-8") as file:
+        return json.load(file)
+
+
+def append_log(path, message):
+    with (ROOT / path).open("a", encoding="utf-8") as file:
+        file.write(message)
+
 
 def main():
     now = datetime.now(timezone.utc)
 
+    print("=" * 45)
+    print("GREEN SQUARES BOT - COMMIT SYSTEM")
+    print("=" * 45)
+
+    git("rev-parse", "--is-inside-work-tree")
+
     leaderboard = read_json("data/leaderboard.json")
     runs = read_json("data/run_history.json")
 
+    if not runs:
+        raise RuntimeError("No training sessions found.")
+
     latest = runs[-1]
-    today = now.date().isoformat()
 
-    daily_report = [
-        "GREEN SQUARES BOT - DAILY REPORT",
-        f"Date: {today}",
-        "",
-        f"Total matches: {leaderboard['total_matches']}",
-        f"X wins: {leaderboard['X']['wins']}",
-        f"O wins: {leaderboard['O']['wins']}",
-        f"Draws: {leaderboard['X']['draws']}",
-        "",
-        f"Latest session: {latest['timestamp']}",
-        f"Matches this session: {latest['matches_played']}",
-        f"Session results: {json.dumps(latest['results'])}",
-        "",
-    ]
+    if latest.get("matches_played") != 10:
+        raise RuntimeError("Latest session must contain 10 matches.")
 
-    with open("daily_log.txt", "a", encoding="utf-8") as f:
-        f.write("\n".join(daily_report))
+    timestamp = now.isoformat()
 
-    with open("commit_log.txt", "a", encoding="utf-8") as f:
-        f.write(
-            f"{now.isoformat()} - "
-            f"Completed {latest['matches_played']} matches\n"
-        )
+    report = f"""
+=============================================
+GREEN SQUARES BOT - TRAINING REPORT
+=============================================
+Date: {now.date().isoformat()}
+Timestamp: {timestamp}
 
-    git("add", "data/", "daily_log.txt", "commit_log.txt")
+OVERALL STATISTICS
+Total matches: {leaderboard['total_matches']}
+X wins: {leaderboard['X']['wins']}
+O wins: {leaderboard['O']['wins']}
+X losses: {leaderboard['X']['losses']}
+O losses: {leaderboard['O']['losses']}
+Draws: {leaderboard['X']['draws']}
 
-    changes = git("diff", "--cached", "--quiet")
+LATEST SESSION
+Timestamp: {latest['timestamp']}
+Matches played: {latest['matches_played']}
+Results: {json.dumps(latest['results'])}
+Q-table states: {json.dumps(latest['q_states'])}
+=============================================
 
-    # git diff --quiet returns 1 when changes exist.
-    # Use returncode instead of check=True for this check.
+"""
+
+    append_log("daily_log.txt", report)
+
+    commit_message = (
+        "bot: training session "
+        f"{now.strftime('%Y-%m-%d %H:%M UTC')}"
+    )
+
+    append_log(
+        "commit_log.txt",
+        f"{timestamp} | {commit_message}\n"
+    )
+
+    # Stage all intended project data.
+    git(
+        "add",
+        "data/",
+        "daily_log.txt",
+        "commit_log.txt"
+    )
+
+    # Check staged changes without raising on exit code 1.
+    changes = git(
+        "diff",
+        "--cached",
+        "--quiet",
+        check=False
+    )
+
     if changes.returncode == 0:
         print("No changes to commit.")
         return
 
+    if changes.returncode != 1:
+        raise RuntimeError(f"Git diff failed: {changes.stderr}")
 
-        
-
+    # Configure Git identity.
+    git("config", "user.name", "Green-Squares-Bot")
     git(
-        "commit",
-        "-m",
-        f"bot: complete training session {now.strftime('%Y-%m-%d %H:%M UTC')}"
+        "config",
+        "user.email",
+        "green-squares-bot@users.noreply.github.com"
     )
 
+    # Commit once.
+    git("commit", "-m", commit_message)
+
+    # Push to the current branch.
     git("push", "origin", "HEAD")
 
-    print("Training data committed and pushed.")
+    print()
+    print("Training session committed and pushed.")
+    print(f"Matches this session: {latest['matches_played']}")
+    print(f"Total matches: {leaderboard['total_matches']}")
+    print("Commit:", commit_message)
+    print("=" * 45)
+
 
 if __name__ == "__main__":
     main()

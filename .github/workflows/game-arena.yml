@@ -1,5 +1,4 @@
-
-name: Green Squares Bot - Natural Activity
+name: Green Squares Bot
 
 on:
   schedule:
@@ -17,7 +16,7 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  self-play:
+  training:
     runs-on: ubuntu-latest
 
     steps:
@@ -26,18 +25,13 @@ jobs:
         with:
           persist-credentials: true
 
-      - name: Set up Python
+      - name: Setup Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
-      - name: Run 10 self-play matches
+      - name: Train bot
         run: python -m game.trainer
 
-      - name: Commit training data
+      - name: Commit results
         run: python commit.py
-
-      - name: Display training summary
-        run: |
-          echo "Training session completed"
-          cat daily_log.txt

@@ -1,13 +1,14 @@
 
 import json
 import os
-import random
 from datetime import datetime, timezone
 
 from game.engine import TicTacToe
 from game.player import QLearningPlayer
 
 DATA_DIR = "data"
+MATCHES_PER_RUN = 10
+
 
 def load_json(filename, default):
     path = os.path.join(DATA_DIR, filename)
@@ -34,25 +35,37 @@ def save_json(filename, data):
 def run_match(players, match_number):
     game = TicTacToe()
 
-    # Alternate the starting player.
-    if match_number % 2:
+    # Alternate the starting player globally.
+    if match_number % 2 == 1:
         game.current_player = "O"
 
     history = []
-    transitions = {"X": [], "O": []}
+
+    transitions = {
+        "X": [],
+        "O": []
+    }
 
     while not game.is_finished():
+
         symbol = game.current_player
         player = players[symbol]
 
         state = game.state()
-        moves = game.available_moves()
+        available_moves = game.available_moves()
 
-        action = player.choose_action(state, moves)
+        if not available_moves:
+            break
+
+        action = player.choose_action(
+            state,
+            available_moves
+        )
 
         transitions[symbol].append((state, action))
 
-        game.make_move(action)
+        if not game.make_move(action):
+            raise RuntimeError("Agent attempted an invalid move.")
 
         history.append({
             "player": symbol,
@@ -60,28 +73,35 @@ def run_match(players, match_number):
             "board": game.state()
         })
 
-        if game.is_finished():
-            break
-
-        game.switch_player()
+        if not game.is_finished():
+            game.switch_player()
 
     winner = game.winner()
 
-    # Win, loss and draw rewards.
+    # Propagate terminal rewards backwards through each
+    # player's own decisions.
     for symbol in ("X", "O"):
-        if winner is None:
-            reward = 2
-        elif winner == symbol:
-            reward = 10
-        else:
-            reward = -10
 
-        # Update all actions from the completed episode.
-        for state, action in transitions[symbol]:
+        if winner is None:
+            terminal_reward = 2
+        elif winner == symbol:
+            terminal_reward = 10
+        else:
+            terminal_reward = -10
+
+        future_return = 0.0
+
+        for state, action in reversed(transitions[symbol]):
+
+            future_return = (
+                terminal_reward
+                + players[symbol].discount * future_return
+            )
+
             players[symbol].update(
                 state,
                 action,
-                reward,
+                future_return,
                 "",
                 []
             )
@@ -89,14 +109,25 @@ def run_match(players, match_number):
     return {
         "winner": winner or "draw",
         "moves": history,
-        "move_count": len(history)
+        "move_count": len(history),
+        "starting_player": (
+            "O" if match_number % 2 == 1 else "X"
+        )
     }
 
 
-def train(matches_per_run=10):
+def train(matches_per_run=MATCHES_PER_RUN):
+
+    if matches_per_run != 10:
+        raise ValueError("This project is configured for 10 matches per run.")
+
     os.makedirs(DATA_DIR, exist_ok=True)
 
-    q_data = load_json("q_tables.json", {"X": {}, "O": {}})
+    # Load previous learning.
+    q_data = load_json(
+        "q_tables.json",
+        {"X": {}, "O": {}}
+    )
 
     players = {
         "X": QLearningPlayer("X"),
@@ -106,14 +137,20 @@ def train(matches_per_run=10):
     players["X"].load_dict(q_data.get("X", {}))
     players["O"].load_dict(q_data.get("O", {}))
 
-    leaderboard = load_json("leaderboard.json", {
-        "X": {"wins": 0, "losses": 0, "draws": 0},
-        "O": {"wins": 0, "losses": 0, "draws": 0},
-        "total_matches": 0
-    })
+    # Load persistent statistics.
+    leaderboard = load_json(
+        "leaderboard.json",
+        {
+            "X": {"wins": 0, "losses": 0, "draws": 0},
+            "O": {"wins": 0, "losses": 0, "draws": 0},
+            "total_matches": 0
+        }
+    )
 
     matches = load_json("matches.json", [])
     runs = load_json("run_history.json", [])
+
+    starting_total = leaderboard["total_matches"]
 
     session_results = {
         "X": 0,
@@ -121,17 +158,33 @@ def train(matches_per_run=10):
         "draws": 0
     }
 
+    session_timestamp = datetime.now(timezone.utc).isoformat()
+
+    print("=" * 45)
+    print("GREEN SQUARES BOT - TRAINING SESSION")
+    print("=" * 45)
+
+    # Run exactly 10 matches.
     for index in range(matches_per_run):
-        result = run_match(players, index)
+
+        match_number = starting_total + index
+
+        result = run_match(
+            players,
+            match_number
+        )
 
         winner = result["winner"]
 
         if winner == "draw":
+
             session_results["draws"] += 1
+
             leaderboard["X"]["draws"] += 1
             leaderboard["O"]["draws"] += 1
 
         else:
+
             loser = "O" if winner == "X" else "X"
 
             session_results[winner] += 1
@@ -141,39 +194,70 @@ def train(matches_per_run=10):
 
         leaderboard["total_matches"] += 1
 
-        matches.append({
+        match_record = {
             "match_id": leaderboard["total_matches"],
             "timestamp": datetime.now(timezone.utc).isoformat(),
             **result
-        })
+        }
 
-    # Persist learned knowledge.
-    save_json("q_tables.json", {
-        "X": players["X"].to_dict(),
-        "O": players["O"].to_dict()
-    })
+        matches.append(match_record)
 
+        print(
+            f"Match {index + 1}/{matches_per_run}: "
+            f"{winner.upper()} | "
+            f"{result['move_count']} moves"
+        )
+
+    # Save persistent learning.
+    save_json(
+        "q_tables.json",
+        {
+            "X": players["X"].to_dict(),
+            "O": players["O"].to_dict()
+        }
+    )
+
+    # Save overall statistics.
     save_json("leaderboard.json", leaderboard)
+
+    # Save match records.
     save_json("matches.json", matches)
 
+    # Build session history.
     run_record = {
-        "timestamp": datetime.now(timezone.utc).isoformat(),
+        "timestamp": session_timestamp,
         "matches_played": matches_per_run,
+        "starting_match_id": starting_total + 1,
+        "ending_match_id": leaderboard["total_matches"],
         "results": session_results,
         "q_states": {
             "X": len(players["X"].q_table),
             "O": len(players["O"].q_table)
+        },
+        "epsilon": {
+            "X": players["X"].epsilon,
+            "O": players["O"].epsilon
         }
     }
 
     runs.append(run_record)
+
     save_json("run_history.json", runs)
 
-    print("Training completed!")
-    print(json.dumps(run_record, indent=2))
+    print()
+    print("TRAINING SESSION COMPLETED")
+    print("-" * 45)
+    print(f"Matches played: {matches_per_run}")
+    print(f"X wins: {session_results['X']}")
+    print(f"O wins: {session_results['O']}")
+    print(f"Draws: {session_results['draws']}")
+    print(f"Total matches: {leaderboard['total_matches']}")
+    print(f"X Q-states: {len(players['X'].q_table)}")
+    print(f"O Q-states: {len(players['O'].q_table)}")
+    print("=" * 45)
 
     return run_record
 
 
 if __name__ == "__main__":
-    train(10)
+    train()
