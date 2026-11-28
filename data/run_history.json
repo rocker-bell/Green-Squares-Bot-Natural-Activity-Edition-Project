@@ -36,5 +36,43 @@
       "X": 0.15,
       "O": 0.15
     }
+  },
+  {
+    "timestamp": "2026-11-28T02:32:22.078632+00:00",
+    "matches_played": 10,
+    "starting_match_id": 21,
+    "ending_match_id": 30,
+    "results": {
+      "X": 4,
+      "O": 3,
+      "draws": 3
+    },
+    "q_states": {
+      "X": 66,
+      "O": 69
+    },
+    "epsilon": {
+      "X": 0.15,
+      "O": 0.15
+    }
+  },
+  {
+    "timestamp": "2026-11-28T16:32:22.418922+00:00",
+    "matches_played": 10,
+    "starting_match_id": 31,
+    "ending_match_id": 40,
+    "results": {
+      "X": 8,
+      "O": 1,
+      "draws": 1
+    },
+    "q_states": {
+      "X": 89,
+      "O": 87
+    },
+    "epsilon": {
+      "X": 0.15,
+      "O": 0.15
+    }
   }
 ]
