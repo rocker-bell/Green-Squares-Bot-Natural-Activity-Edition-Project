@@ -40,18 +40,20 @@ The contribution squares are part of the project's visual inspiration, not its p
 
 | Configuration | Value |
 | :--- | :--- |
-| Scheduled sessions | 3 per day |
+| Scheduled sessions | 5 per day |
 | Matches per session | 10 |
-| Daily target | 30 |
-| Weekly target | 210 |
-| Monthly target (30 days) | 900 |
-| Annual target | 10,950 |
+| Daily target | 50 |
+| Weekly target | 350 |
+| Monthly target (30 days) | 1,500 |
+| Annual target | 18,250 |
 
 ### Schedule
 
 - `08:00 UTC` — Morning session.
 - `14:00 UTC` — Afternoon session.
+- `18:00 UTC` — Early evening session.
 - `20:00 UTC` — Evening session.
+- `23:30 UTC` — Late night session.
 
 ---
 

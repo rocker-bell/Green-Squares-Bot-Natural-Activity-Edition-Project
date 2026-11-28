@@ -79,14 +79,16 @@ GitHub Actions automates the process.
 
 ## ⏱️ Daily training schedule
 
-The bot is configured for three scheduled sessions per day.
+The bot is configured for five scheduled sessions per day.
 
 | Session | UTC | Matches |
 | :--- | :---: | :---: |
 | Morning | `08:00` | 10 |
 | Afternoon | `14:00` | 10 |
+| Early evening | `18:00` | 10 |
 | Evening | `20:00` | 10 |
-| **Daily total** | | **30** |
+| Late night | `23:30` | 10 |
+| **Daily total** | | **50** |
 
 > These are scheduled execution times, not guaranteed exact start times.
 
@@ -96,10 +98,10 @@ The bot is configured for three scheduled sessions per day.
 
 | Period | Target matches |
 | :--- | :---: |
-| Daily | 30 |
-| Weekly | 210 |
-| Monthly (30 days) | 900 |
-| Yearly | 10,950 |
+| Daily | 50 |
+| Weekly | 350 |
+| Monthly (30 days) | 1,500 |
+| Yearly | 18,250 |
 
 > These are theoretical targets assuming all scheduled sessions complete successfully.
 
@@ -228,7 +230,7 @@ Instead of treating those squares as the objective, we use them as a visual repr
 
 Behind every meaningful update is a training session, a dataset modification or a documented improvement.
 
-**30 matches a day. Persistent learning. Real data. Automated experimentation.**
+**50 matches a day. Persistent learning. Real data. Automated experimentation.**
 
 ---
 
