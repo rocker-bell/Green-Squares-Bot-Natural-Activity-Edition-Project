@@ -1,13 +1,13 @@
 {
   "X": {
-    "wins": 32,
-    "losses": 27,
-    "draws": 21
+    "wins": 36,
+    "losses": 32,
+    "draws": 22
   },
   "O": {
-    "wins": 27,
-    "losses": 32,
-    "draws": 21
+    "wins": 32,
+    "losses": 36,
+    "draws": 22
   },
-  "total_matches": 80
+  "total_matches": 90
 }
