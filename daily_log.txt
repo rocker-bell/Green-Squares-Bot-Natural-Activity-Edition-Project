@@ -86,3 +86,575 @@ Results: {"X": 8, "O": 1, "draws": 1}
 Q-table states: {"X": 89, "O": 87}
 =============================================
 
+
+=============================================
+GREEN SQUARES BOT - TRAINING REPORT
+=============================================
+Date: 2026-11-28
+Timestamp: 2026-11-28T21:28:17.441137+00:00
+
+OVERALL STATISTICS
+Total matches: 50
+X wins: 18
+O wins: 20
+X losses: 20
+O losses: 18
+Draws: 12
+
+LATEST SESSION
+Timestamp: 2026-11-28T21:28:17.377060+00:00
+Matches played: 10
+Results: {"X": 1, "O": 7, "draws": 2}
+Q-table states: {"X": 102, "O": 105}
+=============================================
+
+
+=============================================
+GREEN SQUARES BOT - TRAINING REPORT
+=============================================
+Date: 2026-11-29
+Timestamp: 2026-11-29T01:05:38.487179+00:00
+
+OVERALL STATISTICS
+Total matches: 60
+X wins: 21
+O wins: 23
+X losses: 23
+O losses: 21
+Draws: 16
+
+LATEST SESSION
+Timestamp: 2026-11-29T01:05:38.331762+00:00
+Matches played: 10
+Results: {"X": 3, "O": 3, "draws": 4}
+Q-table states: {"X": 116, "O": 119}
+=============================================
+
+
+=============================================
+GREEN SQUARES BOT - TRAINING REPORT
+=============================================
+Date: 2026-11-29
+Timestamp: 2026-11-29T03:52:43.300709+00:00
+
+OVERALL STATISTICS
+Total matches: 70
+X wins: 27
+O wins: 24
+X losses: 24
+O losses: 27
+Draws: 19
+
+LATEST SESSION
+Timestamp: 2026-11-29T03:52:43.255115+00:00
+Matches played: 10
+Results: {"X": 6, "O": 1, "draws": 3}
+Q-table states: {"X": 140, "O": 138}
+=============================================
+
+
+=============================================
+GREEN SQUARES BOT - TRAINING REPORT
+=============================================
+Date: 2026-11-29
+Timestamp: 2026-11-29T16:39:34.758179+00:00
+
+OVERALL STATISTICS
+Total matches: 80
+X wins: 32
+O wins: 27
+X losses: 27
+O losses: 32
+Draws: 21
+
+LATEST SESSION
+Timestamp: 2026-11-29T16:39:34.701288+00:00
+Matches played: 10
+Results: {"X": 5, "O": 3, "draws": 2}
+Q-table states: {"X": 158, "O": 157}
+=============================================
+
+
+=============================================
+GREEN SQUARES BOT - TRAINING REPORT
+=============================================
+Date: 2026-11-29
+Timestamp: 2026-11-29T21:30:02.474881+00:00
+
+OVERALL STATISTICS
+Total matches: 90
+X wins: 36
+O wins: 32
+X losses: 32
+O losses: 36
+Draws: 22
+
+LATEST SESSION
+Timestamp: 2026-11-29T21:30:02.337661+00:00
+Matches played: 10
+Results: {"X": 4, "O": 5, "draws": 1}
+Q-table states: {"X": 176, "O": 175}
+=============================================
+
+
+=============================================
+GREEN SQUARES BOT - TRAINING REPORT
+=============================================
+Date: 2026-11-29
+Timestamp: 2026-11-29T23:43:53.731426+00:00
+
+OVERALL STATISTICS
+Total matches: 100
+X wins: 36
+O wins: 37
+X losses: 37
+O losses: 36
+Draws: 27
+
+LATEST SESSION
+Timestamp: 2026-11-29T23:43:53.669888+00:00
+Matches played: 10
+Results: {"X": 0, "O": 5, "draws": 5}
+Q-table states: {"X": 187, "O": 187}
+=============================================
+
+
+=============================================
+GREEN SQUARES BOT - TRAINING REPORT
+=============================================
+Date: 2026-11-30
+Timestamp: 2026-11-30T01:51:13.311295+00:00
+
+OVERALL STATISTICS
+Total matches: 110
+X wins: 42
+O wins: 40
+X losses: 40
+O losses: 42
+Draws: 28
+
+LATEST SESSION
+Timestamp: 2026-11-30T01:51:13.247678+00:00
+Matches played: 10
+Results: {"X": 6, "O": 3, "draws": 1}
+Q-table states: {"X": 200, "O": 198}
+=============================================
+
+
+=============================================
+GREEN SQUARES BOT - TRAINING REPORT
+=============================================
+Date: 2026-11-30
+Timestamp: 2026-11-30T04:24:23.701844+00:00
+
+OVERALL STATISTICS
+Total matches: 120
+X wins: 44
+O wins: 42
+X losses: 42
+O losses: 44
+Draws: 34
+
+LATEST SESSION
+Timestamp: 2026-11-30T04:24:23.637048+00:00
+Matches played: 10
+Results: {"X": 2, "O": 2, "draws": 6}
+Q-table states: {"X": 213, "O": 210}
+=============================================
+
+
+=============================================
+GREEN SQUARES BOT - TRAINING REPORT
+=============================================
+Date: 2026-11-30
+Timestamp: 2026-11-30T20:42:17.229968+00:00
+
+OVERALL STATISTICS
+Total matches: 130
+X wins: 48
+O wins: 45
+X losses: 45
+O losses: 48
+Draws: 37
+
+LATEST SESSION
+Timestamp: 2026-11-30T20:42:17.182813+00:00
+Matches played: 10
+Results: {"X": 4, "O": 3, "draws": 3}
+Q-table states: {"X": 223, "O": 221}
+=============================================
+
+
+=============================================
+GREEN SQUARES BOT - TRAINING REPORT
+=============================================
+Date: 2026-12-01
+Timestamp: 2026-12-01T04:19:55.914407+00:00
+
+OVERALL STATISTICS
+Total matches: 140
+X wins: 52
+O wins: 48
+X losses: 48
+O losses: 52
+Draws: 40
+
+LATEST SESSION
+Timestamp: 2026-12-01T04:19:55.851178+00:00
+Matches played: 10
+Results: {"X": 4, "O": 3, "draws": 3}
+Q-table states: {"X": 236, "O": 232}
+=============================================
+
+
+=============================================
+GREEN SQUARES BOT - TRAINING REPORT
+=============================================
+Date: 2026-12-01
+Timestamp: 2026-12-01T08:22:03.955799+00:00
+
+OVERALL STATISTICS
+Total matches: 150
+X wins: 57
+O wins: 51
+X losses: 51
+O losses: 57
+Draws: 42
+
+LATEST SESSION
+Timestamp: 2026-12-01T08:22:03.887795+00:00
+Matches played: 10
+Results: {"X": 5, "O": 3, "draws": 2}
+Q-table states: {"X": 251, "O": 249}
+=============================================
+
+
+=============================================
+GREEN SQUARES BOT - TRAINING REPORT
+=============================================
+Date: 2026-12-01
+Timestamp: 2026-12-01T09:18:52.081474+00:00
+
+OVERALL STATISTICS
+Total matches: 160
+X wins: 62
+O wins: 54
+X losses: 54
+O losses: 62
+Draws: 44
+
+LATEST SESSION
+Timestamp: 2026-12-01T09:18:52.011996+00:00
+Matches played: 10
+Results: {"X": 5, "O": 3, "draws": 2}
+Q-table states: {"X": 265, "O": 264}
+=============================================
+
+
+=============================================
+GREEN SQUARES BOT - TRAINING REPORT
+=============================================
+Date: 2026-12-01
+Timestamp: 2026-12-01T12:00:03.808622+00:00
+
+OVERALL STATISTICS
+Total matches: 170
+X wins: 68
+O wins: 55
+X losses: 55
+O losses: 68
+Draws: 47
+
+LATEST SESSION
+Timestamp: 2026-12-01T12:00:03.736649+00:00
+Matches played: 10
+Results: {"X": 6, "O": 1, "draws": 3}
+Q-table states: {"X": 281, "O": 277}
+=============================================
+
+
+=============================================
+GREEN SQUARES BOT - TRAINING REPORT
+=============================================
+Date: 2026-12-02
+Timestamp: 2026-12-02T05:18:06.376098+00:00
+
+OVERALL STATISTICS
+Total matches: 180
+X wins: 68
+O wins: 59
+X losses: 59
+O losses: 68
+Draws: 53
+
+LATEST SESSION
+Timestamp: 2026-12-02T05:18:06.327937+00:00
+Matches played: 10
+Results: {"X": 0, "O": 4, "draws": 6}
+Q-table states: {"X": 288, "O": 286}
+=============================================
+
+
+=============================================
+GREEN SQUARES BOT - TRAINING REPORT
+=============================================
+Date: 2026-12-02
+Timestamp: 2026-12-02T12:03:22.974639+00:00
+
+OVERALL STATISTICS
+Total matches: 190
+X wins: 70
+O wins: 59
+X losses: 59
+O losses: 70
+Draws: 61
+
+LATEST SESSION
+Timestamp: 2026-12-02T12:03:22.752787+00:00
+Matches played: 10
+Results: {"X": 2, "O": 0, "draws": 8}
+Q-table states: {"X": 296, "O": 294}
+=============================================
+
+
+=============================================
+GREEN SQUARES BOT - TRAINING REPORT
+=============================================
+Date: 2026-12-02
+Timestamp: 2026-12-02T14:55:15.967806+00:00
+
+OVERALL STATISTICS
+Total matches: 200
+X wins: 70
+O wins: 65
+X losses: 65
+O losses: 70
+Draws: 65
+
+LATEST SESSION
+Timestamp: 2026-12-02T14:55:15.899917+00:00
+Matches played: 10
+Results: {"X": 0, "O": 6, "draws": 4}
+Q-table states: {"X": 307, "O": 305}
+=============================================
+
+
+=============================================
+GREEN SQUARES BOT - TRAINING REPORT
+=============================================
+Date: 2026-12-02
+Timestamp: 2026-12-02T15:59:15.053339+00:00
+
+OVERALL STATISTICS
+Total matches: 210
+X wins: 73
+O wins: 66
+X losses: 66
+O losses: 73
+Draws: 71
+
+LATEST SESSION
+Timestamp: 2026-12-02T15:59:14.617677+00:00
+Matches played: 10
+Results: {"X": 3, "O": 1, "draws": 6}
+Q-table states: {"X": 315, "O": 311}
+=============================================
+
+
+=============================================
+GREEN SQUARES BOT - TRAINING REPORT
+=============================================
+Date: 2026-12-02
+Timestamp: 2026-12-02T18:23:11.263678+00:00
+
+OVERALL STATISTICS
+Total matches: 220
+X wins: 76
+O wins: 66
+X losses: 66
+O losses: 76
+Draws: 78
+
+LATEST SESSION
+Timestamp: 2026-12-02T18:23:11.179874+00:00
+Matches played: 10
+Results: {"X": 3, "O": 0, "draws": 7}
+Q-table states: {"X": 320, "O": 315}
+=============================================
+
+
+=============================================
+GREEN SQUARES BOT - TRAINING REPORT
+=============================================
+Date: 2026-12-03
+Timestamp: 2026-12-03T09:42:27.234731+00:00
+
+OVERALL STATISTICS
+Total matches: 230
+X wins: 79
+O wins: 68
+X losses: 68
+O losses: 79
+Draws: 83
+
+LATEST SESSION
+Timestamp: 2026-12-03T09:42:27.173031+00:00
+Matches played: 10
+Results: {"X": 3, "O": 2, "draws": 5}
+Q-table states: {"X": 328, "O": 323}
+=============================================
+
+
+=============================================
+GREEN SQUARES BOT - TRAINING REPORT
+=============================================
+Date: 2026-12-03
+Timestamp: 2026-12-03T16:10:41.243239+00:00
+
+OVERALL STATISTICS
+Total matches: 240
+X wins: 83
+O wins: 72
+X losses: 72
+O losses: 83
+Draws: 85
+
+LATEST SESSION
+Timestamp: 2026-12-03T16:10:41.180317+00:00
+Matches played: 10
+Results: {"X": 4, "O": 4, "draws": 2}
+Q-table states: {"X": 340, "O": 334}
+=============================================
+
+
+=============================================
+GREEN SQUARES BOT - TRAINING REPORT
+=============================================
+Date: 2026-12-03
+Timestamp: 2026-12-03T19:21:14.289804+00:00
+
+OVERALL STATISTICS
+Total matches: 250
+X wins: 85
+O wins: 75
+X losses: 75
+O losses: 85
+Draws: 90
+
+LATEST SESSION
+Timestamp: 2026-12-03T19:21:14.213179+00:00
+Matches played: 10
+Results: {"X": 2, "O": 3, "draws": 5}
+Q-table states: {"X": 352, "O": 346}
+=============================================
+
+
+=============================================
+GREEN SQUARES BOT - TRAINING REPORT
+=============================================
+Date: 2026-12-03
+Timestamp: 2026-12-03T20:28:56.622050+00:00
+
+OVERALL STATISTICS
+Total matches: 260
+X wins: 85
+O wins: 80
+X losses: 80
+O losses: 85
+Draws: 95
+
+LATEST SESSION
+Timestamp: 2026-12-03T20:28:56.549473+00:00
+Matches played: 10
+Results: {"X": 0, "O": 5, "draws": 5}
+Q-table states: {"X": 360, "O": 356}
+=============================================
+
+
+=============================================
+GREEN SQUARES BOT - TRAINING REPORT
+=============================================
+Date: 2026-12-03
+Timestamp: 2026-12-03T22:13:13.987815+00:00
+
+OVERALL STATISTICS
+Total matches: 270
+X wins: 90
+O wins: 83
+X losses: 83
+O losses: 90
+Draws: 97
+
+LATEST SESSION
+Timestamp: 2026-12-03T22:13:13.736269+00:00
+Matches played: 10
+Results: {"X": 5, "O": 3, "draws": 2}
+Q-table states: {"X": 370, "O": 363}
+=============================================
+
+
+=============================================
+GREEN SQUARES BOT - TRAINING REPORT
+=============================================
+Date: 2026-12-04
+Timestamp: 2026-12-04T11:37:23.121402+00:00
+
+OVERALL STATISTICS
+Total matches: 280
+X wins: 93
+O wins: 84
+X losses: 84
+O losses: 93
+Draws: 103
+
+LATEST SESSION
+Timestamp: 2026-12-04T11:37:22.896451+00:00
+Matches played: 10
+Results: {"X": 3, "O": 1, "draws": 6}
+Q-table states: {"X": 377, "O": 367}
+=============================================
+
+
+=============================================
+GREEN SQUARES BOT - TRAINING REPORT
+=============================================
+Date: 2026-12-04
+Timestamp: 2026-12-04T16:35:11.947065+00:00
+
+OVERALL STATISTICS
+Total matches: 290
+X wins: 96
+O wins: 87
+X losses: 87
+O losses: 96
+Draws: 107
+
+LATEST SESSION
+Timestamp: 2026-12-04T16:35:11.699962+00:00
+Matches played: 10
+Results: {"X": 3, "O": 3, "draws": 4}
+Q-table states: {"X": 393, "O": 381}
+=============================================
+
+
+=============================================
+GREEN SQUARES BOT - TRAINING REPORT
+=============================================
+Date: 2026-12-04
+Timestamp: 2026-12-04T21:43:45.202732+00:00
+
+OVERALL STATISTICS
+Total matches: 300
+X wins: 97
+O wins: 91
+X losses: 91
+O losses: 97
+Draws: 112
+
+LATEST SESSION
+Timestamp: 2026-12-04T21:43:45.139947+00:00
+Matches played: 10
+Results: {"X": 1, "O": 4, "draws": 5}
+Q-table states: {"X": 406, "O": 397}
+=============================================
+

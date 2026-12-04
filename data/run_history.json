@@ -74,5 +74,499 @@
       "X": 0.15,
       "O": 0.15
     }
+  },
+  {
+    "timestamp": "2026-11-28T21:28:17.377060+00:00",
+    "matches_played": 10,
+    "starting_match_id": 41,
+    "ending_match_id": 50,
+    "results": {
+      "X": 1,
+      "O": 7,
+      "draws": 2
+    },
+    "q_states": {
+      "X": 102,
+      "O": 105
+    },
+    "epsilon": {
+      "X": 0.15,
+      "O": 0.15
+    }
+  },
+  {
+    "timestamp": "2026-11-29T01:05:38.331762+00:00",
+    "matches_played": 10,
+    "starting_match_id": 51,
+    "ending_match_id": 60,
+    "results": {
+      "X": 3,
+      "O": 3,
+      "draws": 4
+    },
+    "q_states": {
+      "X": 116,
+      "O": 119
+    },
+    "epsilon": {
+      "X": 0.15,
+      "O": 0.15
+    }
+  },
+  {
+    "timestamp": "2026-11-29T03:52:43.255115+00:00",
+    "matches_played": 10,
+    "starting_match_id": 61,
+    "ending_match_id": 70,
+    "results": {
+      "X": 6,
+      "O": 1,
+      "draws": 3
+    },
+    "q_states": {
+      "X": 140,
+      "O": 138
+    },
+    "epsilon": {
+      "X": 0.15,
+      "O": 0.15
+    }
+  },
+  {
+    "timestamp": "2026-11-29T16:39:34.701288+00:00",
+    "matches_played": 10,
+    "starting_match_id": 71,
+    "ending_match_id": 80,
+    "results": {
+      "X": 5,
+      "O": 3,
+      "draws": 2
+    },
+    "q_states": {
+      "X": 158,
+      "O": 157
+    },
+    "epsilon": {
+      "X": 0.15,
+      "O": 0.15
+    }
+  },
+  {
+    "timestamp": "2026-11-29T21:30:02.337661+00:00",
+    "matches_played": 10,
+    "starting_match_id": 81,
+    "ending_match_id": 90,
+    "results": {
+      "X": 4,
+      "O": 5,
+      "draws": 1
+    },
+    "q_states": {
+      "X": 176,
+      "O": 175
+    },
+    "epsilon": {
+      "X": 0.15,
+      "O": 0.15
+    }
+  },
+  {
+    "timestamp": "2026-11-29T23:43:53.669888+00:00",
+    "matches_played": 10,
+    "starting_match_id": 91,
+    "ending_match_id": 100,
+    "results": {
+      "X": 0,
+      "O": 5,
+      "draws": 5
+    },
+    "q_states": {
+      "X": 187,
+      "O": 187
+    },
+    "epsilon": {
+      "X": 0.15,
+      "O": 0.15
+    }
+  },
+  {
+    "timestamp": "2026-11-30T01:51:13.247678+00:00",
+    "matches_played": 10,
+    "starting_match_id": 101,
+    "ending_match_id": 110,
+    "results": {
+      "X": 6,
+      "O": 3,
+      "draws": 1
+    },
+    "q_states": {
+      "X": 200,
+      "O": 198
+    },
+    "epsilon": {
+      "X": 0.15,
+      "O": 0.15
+    }
+  },
+  {
+    "timestamp": "2026-11-30T04:24:23.637048+00:00",
+    "matches_played": 10,
+    "starting_match_id": 111,
+    "ending_match_id": 120,
+    "results": {
+      "X": 2,
+      "O": 2,
+      "draws": 6
+    },
+    "q_states": {
+      "X": 213,
+      "O": 210
+    },
+    "epsilon": {
+      "X": 0.15,
+      "O": 0.15
+    }
+  },
+  {
+    "timestamp": "2026-11-30T20:42:17.182813+00:00",
+    "matches_played": 10,
+    "starting_match_id": 121,
+    "ending_match_id": 130,
+    "results": {
+      "X": 4,
+      "O": 3,
+      "draws": 3
+    },
+    "q_states": {
+      "X": 223,
+      "O": 221
+    },
+    "epsilon": {
+      "X": 0.15,
+      "O": 0.15
+    }
+  },
+  {
+    "timestamp": "2026-12-01T04:19:55.851178+00:00",
+    "matches_played": 10,
+    "starting_match_id": 131,
+    "ending_match_id": 140,
+    "results": {
+      "X": 4,
+      "O": 3,
+      "draws": 3
+    },
+    "q_states": {
+      "X": 236,
+      "O": 232
+    },
+    "epsilon": {
+      "X": 0.15,
+      "O": 0.15
+    }
+  },
+  {
+    "timestamp": "2026-12-01T08:22:03.887795+00:00",
+    "matches_played": 10,
+    "starting_match_id": 141,
+    "ending_match_id": 150,
+    "results": {
+      "X": 5,
+      "O": 3,
+      "draws": 2
+    },
+    "q_states": {
+      "X": 251,
+      "O": 249
+    },
+    "epsilon": {
+      "X": 0.15,
+      "O": 0.15
+    }
+  },
+  {
+    "timestamp": "2026-12-01T09:18:52.011996+00:00",
+    "matches_played": 10,
+    "starting_match_id": 151,
+    "ending_match_id": 160,
+    "results": {
+      "X": 5,
+      "O": 3,
+      "draws": 2
+    },
+    "q_states": {
+      "X": 265,
+      "O": 264
+    },
+    "epsilon": {
+      "X": 0.15,
+      "O": 0.15
+    }
+  },
+  {
+    "timestamp": "2026-12-01T12:00:03.736649+00:00",
+    "matches_played": 10,
+    "starting_match_id": 161,
+    "ending_match_id": 170,
+    "results": {
+      "X": 6,
+      "O": 1,
+      "draws": 3
+    },
+    "q_states": {
+      "X": 281,
+      "O": 277
+    },
+    "epsilon": {
+      "X": 0.15,
+      "O": 0.15
+    }
+  },
+  {
+    "timestamp": "2026-12-02T05:18:06.327937+00:00",
+    "matches_played": 10,
+    "starting_match_id": 171,
+    "ending_match_id": 180,
+    "results": {
+      "X": 0,
+      "O": 4,
+      "draws": 6
+    },
+    "q_states": {
+      "X": 288,
+      "O": 286
+    },
+    "epsilon": {
+      "X": 0.15,
+      "O": 0.15
+    }
+  },
+  {
+    "timestamp": "2026-12-02T12:03:22.752787+00:00",
+    "matches_played": 10,
+    "starting_match_id": 181,
+    "ending_match_id": 190,
+    "results": {
+      "X": 2,
+      "O": 0,
+      "draws": 8
+    },
+    "q_states": {
+      "X": 296,
+      "O": 294
+    },
+    "epsilon": {
+      "X": 0.15,
+      "O": 0.15
+    }
+  },
+  {
+    "timestamp": "2026-12-02T14:55:15.899917+00:00",
+    "matches_played": 10,
+    "starting_match_id": 191,
+    "ending_match_id": 200,
+    "results": {
+      "X": 0,
+      "O": 6,
+      "draws": 4
+    },
+    "q_states": {
+      "X": 307,
+      "O": 305
+    },
+    "epsilon": {
+      "X": 0.15,
+      "O": 0.15
+    }
+  },
+  {
+    "timestamp": "2026-12-02T15:59:14.617677+00:00",
+    "matches_played": 10,
+    "starting_match_id": 201,
+    "ending_match_id": 210,
+    "results": {
+      "X": 3,
+      "O": 1,
+      "draws": 6
+    },
+    "q_states": {
+      "X": 315,
+      "O": 311
+    },
+    "epsilon": {
+      "X": 0.15,
+      "O": 0.15
+    }
+  },
+  {
+    "timestamp": "2026-12-02T18:23:11.179874+00:00",
+    "matches_played": 10,
+    "starting_match_id": 211,
+    "ending_match_id": 220,
+    "results": {
+      "X": 3,
+      "O": 0,
+      "draws": 7
+    },
+    "q_states": {
+      "X": 320,
+      "O": 315
+    },
+    "epsilon": {
+      "X": 0.15,
+      "O": 0.15
+    }
+  },
+  {
+    "timestamp": "2026-12-03T09:42:27.173031+00:00",
+    "matches_played": 10,
+    "starting_match_id": 221,
+    "ending_match_id": 230,
+    "results": {
+      "X": 3,
+      "O": 2,
+      "draws": 5
+    },
+    "q_states": {
+      "X": 328,
+      "O": 323
+    },
+    "epsilon": {
+      "X": 0.15,
+      "O": 0.15
+    }
+  },
+  {
+    "timestamp": "2026-12-03T16:10:41.180317+00:00",
+    "matches_played": 10,
+    "starting_match_id": 231,
+    "ending_match_id": 240,
+    "results": {
+      "X": 4,
+      "O": 4,
+      "draws": 2
+    },
+    "q_states": {
+      "X": 340,
+      "O": 334
+    },
+    "epsilon": {
+      "X": 0.15,
+      "O": 0.15
+    }
+  },
+  {
+    "timestamp": "2026-12-03T19:21:14.213179+00:00",
+    "matches_played": 10,
+    "starting_match_id": 241,
+    "ending_match_id": 250,
+    "results": {
+      "X": 2,
+      "O": 3,
+      "draws": 5
+    },
+    "q_states": {
+      "X": 352,
+      "O": 346
+    },
+    "epsilon": {
+      "X": 0.15,
+      "O": 0.15
+    }
+  },
+  {
+    "timestamp": "2026-12-03T20:28:56.549473+00:00",
+    "matches_played": 10,
+    "starting_match_id": 251,
+    "ending_match_id": 260,
+    "results": {
+      "X": 0,
+      "O": 5,
+      "draws": 5
+    },
+    "q_states": {
+      "X": 360,
+      "O": 356
+    },
+    "epsilon": {
+      "X": 0.15,
+      "O": 0.15
+    }
+  },
+  {
+    "timestamp": "2026-12-03T22:13:13.736269+00:00",
+    "matches_played": 10,
+    "starting_match_id": 261,
+    "ending_match_id": 270,
+    "results": {
+      "X": 5,
+      "O": 3,
+      "draws": 2
+    },
+    "q_states": {
+      "X": 370,
+      "O": 363
+    },
+    "epsilon": {
+      "X": 0.15,
+      "O": 0.15
+    }
+  },
+  {
+    "timestamp": "2026-12-04T11:37:22.896451+00:00",
+    "matches_played": 10,
+    "starting_match_id": 271,
+    "ending_match_id": 280,
+    "results": {
+      "X": 3,
+      "O": 1,
+      "draws": 6
+    },
+    "q_states": {
+      "X": 377,
+      "O": 367
+    },
+    "epsilon": {
+      "X": 0.15,
+      "O": 0.15
+    }
+  },
+  {
+    "timestamp": "2026-12-04T16:35:11.699962+00:00",
+    "matches_played": 10,
+    "starting_match_id": 281,
+    "ending_match_id": 290,
+    "results": {
+      "X": 3,
+      "O": 3,
+      "draws": 4
+    },
+    "q_states": {
+      "X": 393,
+      "O": 381
+    },
+    "epsilon": {
+      "X": 0.15,
+      "O": 0.15
+    }
+  },
+  {
+    "timestamp": "2026-12-04T21:43:45.139947+00:00",
+    "matches_played": 10,
+    "starting_match_id": 291,
+    "ending_match_id": 300,
+    "results": {
+      "X": 1,
+      "O": 4,
+      "draws": 5
+    },
+    "q_states": {
+      "X": 406,
+      "O": 397
+    },
+    "epsilon": {
+      "X": 0.15,
+      "O": 0.15
+    }
   }
 ]
