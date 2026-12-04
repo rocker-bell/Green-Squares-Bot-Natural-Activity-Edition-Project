@@ -6,7 +6,9 @@ on:
     - cron: "0 14 * * *"
     - cron: "0 18 * * *"
     - cron: "0 20 * * *"
+    - cron: "0 21 * * *"
     - cron: "30 23 * * *"
+    
 
 
   workflow_dispatch:

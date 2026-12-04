@@ -7,7 +7,7 @@ from game.engine import TicTacToe
 from game.player import QLearningPlayer
 
 DATA_DIR = "data"
-MATCHES_PER_RUN = 10
+MATCHES_PER_RUN = 50
 
 
 def load_json(filename, default):
@@ -118,8 +118,8 @@ def run_match(players, match_number):
 
 def train(matches_per_run=MATCHES_PER_RUN):
 
-    if matches_per_run != 10:
-        raise ValueError("This project is configured for 10 matches per run.")
+    if matches_per_run != 50:
+        raise ValueError("This project is configured for 50 matches per run.")
 
     os.makedirs(DATA_DIR, exist_ok=True)
 

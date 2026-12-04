@@ -49,7 +49,7 @@ def main():
 
     latest = runs[-1]
 
-    if latest.get("matches_played") != 10:
+    if latest.get("matches_played") != 50:
         raise RuntimeError("Latest session must contain 10 matches.")
 
     timestamp = now.isoformat()
