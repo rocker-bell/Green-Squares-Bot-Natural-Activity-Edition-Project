@@ -777,5 +777,24 @@
       "X": 0.15,
       "O": 0.15
     }
+  },
+  {
+    "timestamp": "2026-12-06T21:34:04.314131+00:00",
+    "matches_played": 50,
+    "starting_match_id": 851,
+    "ending_match_id": 900,
+    "results": {
+      "X": 15,
+      "O": 15,
+      "draws": 20
+    },
+    "q_states": {
+      "X": 1005,
+      "O": 1013
+    },
+    "epsilon": {
+      "X": 0.15,
+      "O": 0.15
+    }
   }
 ]
