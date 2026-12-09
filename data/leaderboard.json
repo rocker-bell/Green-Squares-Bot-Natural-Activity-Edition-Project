@@ -1,13 +1,13 @@
 {
   "X": {
-    "wins": 473,
-    "losses": 528,
-    "draws": 599
+    "wins": 481,
+    "losses": 542,
+    "draws": 627
   },
   "O": {
-    "wins": 528,
-    "losses": 473,
-    "draws": 599
+    "wins": 542,
+    "losses": 481,
+    "draws": 627
   },
-  "total_matches": 1600
+  "total_matches": 1650
 }
