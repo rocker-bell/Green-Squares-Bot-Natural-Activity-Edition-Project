@@ -112043,5 +112043,2425 @@
     ],
     "move_count": 9,
     "starting_player": "O"
+  },
+  {
+    "match_id": 2301,
+    "timestamp": "2026-12-12T01:02:32.372668+00:00",
+    "winner": "X",
+    "moves": [
+      {
+        "player": "X",
+        "move": 2,
+        "board": "__X______"
+      },
+      {
+        "player": "O",
+        "move": 6,
+        "board": "__X___O__"
+      },
+      {
+        "player": "X",
+        "move": 4,
+        "board": "__X_X_O__"
+      },
+      {
+        "player": "O",
+        "move": 3,
+        "board": "__XOX_O__"
+      },
+      {
+        "player": "X",
+        "move": 8,
+        "board": "__XOX_O_X"
+      },
+      {
+        "player": "O",
+        "move": 1,
+        "board": "_OXOX_O_X"
+      },
+      {
+        "player": "X",
+        "move": 0,
+        "board": "XOXOX_O_X"
+      }
+    ],
+    "move_count": 7,
+    "starting_player": "X"
+  },
+  {
+    "match_id": 2302,
+    "timestamp": "2026-12-12T01:02:32.372751+00:00",
+    "winner": "O",
+    "moves": [
+      {
+        "player": "O",
+        "move": 8,
+        "board": "________O"
+      },
+      {
+        "player": "X",
+        "move": 1,
+        "board": "_X______O"
+      },
+      {
+        "player": "O",
+        "move": 6,
+        "board": "_X____O_O"
+      },
+      {
+        "player": "X",
+        "move": 0,
+        "board": "XX____O_O"
+      },
+      {
+        "player": "O",
+        "move": 5,
+        "board": "XX___OO_O"
+      },
+      {
+        "player": "X",
+        "move": 7,
+        "board": "XX___OOXO"
+      },
+      {
+        "player": "O",
+        "move": 2,
+        "board": "XXO__OOXO"
+      }
+    ],
+    "move_count": 7,
+    "starting_player": "O"
+  },
+  {
+    "match_id": 2303,
+    "timestamp": "2026-12-12T01:02:32.372831+00:00",
+    "winner": "O",
+    "moves": [
+      {
+        "player": "X",
+        "move": 2,
+        "board": "__X______"
+      },
+      {
+        "player": "O",
+        "move": 6,
+        "board": "__X___O__"
+      },
+      {
+        "player": "X",
+        "move": 1,
+        "board": "_XX___O__"
+      },
+      {
+        "player": "O",
+        "move": 0,
+        "board": "OXX___O__"
+      },
+      {
+        "player": "X",
+        "move": 3,
+        "board": "OXXX__O__"
+      },
+      {
+        "player": "O",
+        "move": 8,
+        "board": "OXXX__O_O"
+      },
+      {
+        "player": "X",
+        "move": 4,
+        "board": "OXXXX_O_O"
+      },
+      {
+        "player": "O",
+        "move": 7,
+        "board": "OXXXX_OOO"
+      }
+    ],
+    "move_count": 8,
+    "starting_player": "X"
+  },
+  {
+    "match_id": 2304,
+    "timestamp": "2026-12-12T01:02:32.372920+00:00",
+    "winner": "draw",
+    "moves": [
+      {
+        "player": "O",
+        "move": 8,
+        "board": "________O"
+      },
+      {
+        "player": "X",
+        "move": 0,
+        "board": "X_______O"
+      },
+      {
+        "player": "O",
+        "move": 6,
+        "board": "X_____O_O"
+      },
+      {
+        "player": "X",
+        "move": 7,
+        "board": "X_____OXO"
+      },
+      {
+        "player": "O",
+        "move": 5,
+        "board": "X____OOXO"
+      },
+      {
+        "player": "X",
+        "move": 2,
+        "board": "X_X__OOXO"
+      },
+      {
+        "player": "O",
+        "move": 4,
+        "board": "X_X_OOOXO"
+      },
+      {
+        "player": "X",
+        "move": 3,
+        "board": "X_XXOOOXO"
+      },
+      {
+        "player": "O",
+        "move": 1,
+        "board": "XOXXOOOXO"
+      }
+    ],
+    "move_count": 9,
+    "starting_player": "O"
+  },
+  {
+    "match_id": 2305,
+    "timestamp": "2026-12-12T01:02:32.372977+00:00",
+    "winner": "O",
+    "moves": [
+      {
+        "player": "X",
+        "move": 3,
+        "board": "___X_____"
+      },
+      {
+        "player": "O",
+        "move": 4,
+        "board": "___XO____"
+      },
+      {
+        "player": "X",
+        "move": 8,
+        "board": "___XO___X"
+      },
+      {
+        "player": "O",
+        "move": 6,
+        "board": "___XO_O_X"
+      },
+      {
+        "player": "X",
+        "move": 1,
+        "board": "_X_XO_O_X"
+      },
+      {
+        "player": "O",
+        "move": 2,
+        "board": "_XOXO_O_X"
+      }
+    ],
+    "move_count": 6,
+    "starting_player": "X"
+  },
+  {
+    "match_id": 2306,
+    "timestamp": "2026-12-12T01:02:32.373064+00:00",
+    "winner": "draw",
+    "moves": [
+      {
+        "player": "O",
+        "move": 8,
+        "board": "________O"
+      },
+      {
+        "player": "X",
+        "move": 0,
+        "board": "X_______O"
+      },
+      {
+        "player": "O",
+        "move": 1,
+        "board": "XO______O"
+      },
+      {
+        "player": "X",
+        "move": 6,
+        "board": "XO____X_O"
+      },
+      {
+        "player": "O",
+        "move": 3,
+        "board": "XO_O__X_O"
+      },
+      {
+        "player": "X",
+        "move": 7,
+        "board": "XO_O__XXO"
+      },
+      {
+        "player": "O",
+        "move": 4,
+        "board": "XO_OO_XXO"
+      },
+      {
+        "player": "X",
+        "move": 5,
+        "board": "XO_OOXXXO"
+      },
+      {
+        "player": "O",
+        "move": 2,
+        "board": "XOOOOXXXO"
+      }
+    ],
+    "move_count": 9,
+    "starting_player": "O"
+  },
+  {
+    "match_id": 2307,
+    "timestamp": "2026-12-12T01:02:32.373145+00:00",
+    "winner": "X",
+    "moves": [
+      {
+        "player": "X",
+        "move": 2,
+        "board": "__X______"
+      },
+      {
+        "player": "O",
+        "move": 6,
+        "board": "__X___O__"
+      },
+      {
+        "player": "X",
+        "move": 7,
+        "board": "__X___OX_"
+      },
+      {
+        "player": "O",
+        "move": 5,
+        "board": "__X__OOX_"
+      },
+      {
+        "player": "X",
+        "move": 4,
+        "board": "__X_XOOX_"
+      },
+      {
+        "player": "O",
+        "move": 3,
+        "board": "__XOXOOX_"
+      },
+      {
+        "player": "X",
+        "move": 8,
+        "board": "__XOXOOXX"
+      },
+      {
+        "player": "O",
+        "move": 1,
+        "board": "_OXOXOOXX"
+      },
+      {
+        "player": "X",
+        "move": 0,
+        "board": "XOXOXOOXX"
+      }
+    ],
+    "move_count": 9,
+    "starting_player": "X"
+  },
+  {
+    "match_id": 2308,
+    "timestamp": "2026-12-12T01:02:32.373215+00:00",
+    "winner": "O",
+    "moves": [
+      {
+        "player": "O",
+        "move": 8,
+        "board": "________O"
+      },
+      {
+        "player": "X",
+        "move": 0,
+        "board": "X_______O"
+      },
+      {
+        "player": "O",
+        "move": 1,
+        "board": "XO______O"
+      },
+      {
+        "player": "X",
+        "move": 7,
+        "board": "XO_____XO"
+      },
+      {
+        "player": "O",
+        "move": 2,
+        "board": "XOO____XO"
+      },
+      {
+        "player": "X",
+        "move": 6,
+        "board": "XOO___XXO"
+      },
+      {
+        "player": "O",
+        "move": 5,
+        "board": "XOO__OXXO"
+      }
+    ],
+    "move_count": 7,
+    "starting_player": "O"
+  },
+  {
+    "match_id": 2309,
+    "timestamp": "2026-12-12T01:02:32.373298+00:00",
+    "winner": "draw",
+    "moves": [
+      {
+        "player": "X",
+        "move": 2,
+        "board": "__X______"
+      },
+      {
+        "player": "O",
+        "move": 6,
+        "board": "__X___O__"
+      },
+      {
+        "player": "X",
+        "move": 4,
+        "board": "__X_X_O__"
+      },
+      {
+        "player": "O",
+        "move": 3,
+        "board": "__XOX_O__"
+      },
+      {
+        "player": "X",
+        "move": 7,
+        "board": "__XOX_OX_"
+      },
+      {
+        "player": "O",
+        "move": 1,
+        "board": "_OXOX_OX_"
+      },
+      {
+        "player": "X",
+        "move": 5,
+        "board": "_OXOXXOX_"
+      },
+      {
+        "player": "O",
+        "move": 8,
+        "board": "_OXOXXOXO"
+      },
+      {
+        "player": "X",
+        "move": 0,
+        "board": "XOXOXXOXO"
+      }
+    ],
+    "move_count": 9,
+    "starting_player": "X"
+  },
+  {
+    "match_id": 2310,
+    "timestamp": "2026-12-12T01:02:32.373361+00:00",
+    "winner": "O",
+    "moves": [
+      {
+        "player": "O",
+        "move": 8,
+        "board": "________O"
+      },
+      {
+        "player": "X",
+        "move": 0,
+        "board": "X_______O"
+      },
+      {
+        "player": "O",
+        "move": 1,
+        "board": "XO______O"
+      },
+      {
+        "player": "X",
+        "move": 6,
+        "board": "XO____X_O"
+      },
+      {
+        "player": "O",
+        "move": 5,
+        "board": "XO___OX_O"
+      },
+      {
+        "player": "X",
+        "move": 4,
+        "board": "XO__XOX_O"
+      },
+      {
+        "player": "O",
+        "move": 2,
+        "board": "XOO_XOX_O"
+      }
+    ],
+    "move_count": 7,
+    "starting_player": "O"
+  },
+  {
+    "match_id": 2311,
+    "timestamp": "2026-12-12T01:02:32.373428+00:00",
+    "winner": "X",
+    "moves": [
+      {
+        "player": "X",
+        "move": 2,
+        "board": "__X______"
+      },
+      {
+        "player": "O",
+        "move": 6,
+        "board": "__X___O__"
+      },
+      {
+        "player": "X",
+        "move": 4,
+        "board": "__X_X_O__"
+      },
+      {
+        "player": "O",
+        "move": 3,
+        "board": "__XOX_O__"
+      },
+      {
+        "player": "X",
+        "move": 1,
+        "board": "_XXOX_O__"
+      },
+      {
+        "player": "O",
+        "move": 5,
+        "board": "_XXOXOO__"
+      },
+      {
+        "player": "X",
+        "move": 7,
+        "board": "_XXOXOOX_"
+      }
+    ],
+    "move_count": 7,
+    "starting_player": "X"
+  },
+  {
+    "match_id": 2312,
+    "timestamp": "2026-12-12T01:02:32.373524+00:00",
+    "winner": "draw",
+    "moves": [
+      {
+        "player": "O",
+        "move": 8,
+        "board": "________O"
+      },
+      {
+        "player": "X",
+        "move": 0,
+        "board": "X_______O"
+      },
+      {
+        "player": "O",
+        "move": 1,
+        "board": "XO______O"
+      },
+      {
+        "player": "X",
+        "move": 6,
+        "board": "XO____X_O"
+      },
+      {
+        "player": "O",
+        "move": 3,
+        "board": "XO_O__X_O"
+      },
+      {
+        "player": "X",
+        "move": 5,
+        "board": "XO_O_XX_O"
+      },
+      {
+        "player": "O",
+        "move": 2,
+        "board": "XOOO_XX_O"
+      },
+      {
+        "player": "X",
+        "move": 7,
+        "board": "XOOO_XXXO"
+      },
+      {
+        "player": "O",
+        "move": 4,
+        "board": "XOOOOXXXO"
+      }
+    ],
+    "move_count": 9,
+    "starting_player": "O"
+  },
+  {
+    "match_id": 2313,
+    "timestamp": "2026-12-12T01:02:32.373610+00:00",
+    "winner": "draw",
+    "moves": [
+      {
+        "player": "X",
+        "move": 2,
+        "board": "__X______"
+      },
+      {
+        "player": "O",
+        "move": 6,
+        "board": "__X___O__"
+      },
+      {
+        "player": "X",
+        "move": 4,
+        "board": "__X_X_O__"
+      },
+      {
+        "player": "O",
+        "move": 8,
+        "board": "__X_X_O_O"
+      },
+      {
+        "player": "X",
+        "move": 0,
+        "board": "X_X_X_O_O"
+      },
+      {
+        "player": "O",
+        "move": 1,
+        "board": "XOX_X_O_O"
+      },
+      {
+        "player": "X",
+        "move": 7,
+        "board": "XOX_X_OXO"
+      },
+      {
+        "player": "O",
+        "move": 3,
+        "board": "XOXOX_OXO"
+      },
+      {
+        "player": "X",
+        "move": 5,
+        "board": "XOXOXXOXO"
+      }
+    ],
+    "move_count": 9,
+    "starting_player": "X"
+  },
+  {
+    "match_id": 2314,
+    "timestamp": "2026-12-12T01:02:32.373696+00:00",
+    "winner": "draw",
+    "moves": [
+      {
+        "player": "O",
+        "move": 8,
+        "board": "________O"
+      },
+      {
+        "player": "X",
+        "move": 0,
+        "board": "X_______O"
+      },
+      {
+        "player": "O",
+        "move": 1,
+        "board": "XO______O"
+      },
+      {
+        "player": "X",
+        "move": 6,
+        "board": "XO____X_O"
+      },
+      {
+        "player": "O",
+        "move": 3,
+        "board": "XO_O__X_O"
+      },
+      {
+        "player": "X",
+        "move": 5,
+        "board": "XO_O_XX_O"
+      },
+      {
+        "player": "O",
+        "move": 2,
+        "board": "XOOO_XX_O"
+      },
+      {
+        "player": "X",
+        "move": 4,
+        "board": "XOOOXXX_O"
+      },
+      {
+        "player": "O",
+        "move": 7,
+        "board": "XOOOXXXOO"
+      }
+    ],
+    "move_count": 9,
+    "starting_player": "O"
+  },
+  {
+    "match_id": 2315,
+    "timestamp": "2026-12-12T01:02:32.373759+00:00",
+    "winner": "X",
+    "moves": [
+      {
+        "player": "X",
+        "move": 2,
+        "board": "__X______"
+      },
+      {
+        "player": "O",
+        "move": 6,
+        "board": "__X___O__"
+      },
+      {
+        "player": "X",
+        "move": 4,
+        "board": "__X_X_O__"
+      },
+      {
+        "player": "O",
+        "move": 8,
+        "board": "__X_X_O_O"
+      },
+      {
+        "player": "X",
+        "move": 7,
+        "board": "__X_X_OXO"
+      },
+      {
+        "player": "O",
+        "move": 0,
+        "board": "O_X_X_OXO"
+      },
+      {
+        "player": "X",
+        "move": 1,
+        "board": "OXX_X_OXO"
+      }
+    ],
+    "move_count": 7,
+    "starting_player": "X"
+  },
+  {
+    "match_id": 2316,
+    "timestamp": "2026-12-12T01:02:32.373840+00:00",
+    "winner": "draw",
+    "moves": [
+      {
+        "player": "O",
+        "move": 8,
+        "board": "________O"
+      },
+      {
+        "player": "X",
+        "move": 0,
+        "board": "X_______O"
+      },
+      {
+        "player": "O",
+        "move": 1,
+        "board": "XO______O"
+      },
+      {
+        "player": "X",
+        "move": 6,
+        "board": "XO____X_O"
+      },
+      {
+        "player": "O",
+        "move": 3,
+        "board": "XO_O__X_O"
+      },
+      {
+        "player": "X",
+        "move": 5,
+        "board": "XO_O_XX_O"
+      },
+      {
+        "player": "O",
+        "move": 2,
+        "board": "XOOO_XX_O"
+      },
+      {
+        "player": "X",
+        "move": 7,
+        "board": "XOOO_XXXO"
+      },
+      {
+        "player": "O",
+        "move": 4,
+        "board": "XOOOOXXXO"
+      }
+    ],
+    "move_count": 9,
+    "starting_player": "O"
+  },
+  {
+    "match_id": 2317,
+    "timestamp": "2026-12-12T01:02:32.373895+00:00",
+    "winner": "O",
+    "moves": [
+      {
+        "player": "X",
+        "move": 2,
+        "board": "__X______"
+      },
+      {
+        "player": "O",
+        "move": 8,
+        "board": "__X_____O"
+      },
+      {
+        "player": "X",
+        "move": 6,
+        "board": "__X___X_O"
+      },
+      {
+        "player": "O",
+        "move": 4,
+        "board": "__X_O_X_O"
+      },
+      {
+        "player": "X",
+        "move": 3,
+        "board": "__XXO_X_O"
+      },
+      {
+        "player": "O",
+        "move": 0,
+        "board": "O_XXO_X_O"
+      }
+    ],
+    "move_count": 6,
+    "starting_player": "X"
+  },
+  {
+    "match_id": 2318,
+    "timestamp": "2026-12-12T01:02:32.373980+00:00",
+    "winner": "draw",
+    "moves": [
+      {
+        "player": "O",
+        "move": 8,
+        "board": "________O"
+      },
+      {
+        "player": "X",
+        "move": 0,
+        "board": "X_______O"
+      },
+      {
+        "player": "O",
+        "move": 1,
+        "board": "XO______O"
+      },
+      {
+        "player": "X",
+        "move": 6,
+        "board": "XO____X_O"
+      },
+      {
+        "player": "O",
+        "move": 3,
+        "board": "XO_O__X_O"
+      },
+      {
+        "player": "X",
+        "move": 5,
+        "board": "XO_O_XX_O"
+      },
+      {
+        "player": "O",
+        "move": 2,
+        "board": "XOOO_XX_O"
+      },
+      {
+        "player": "X",
+        "move": 7,
+        "board": "XOOO_XXXO"
+      },
+      {
+        "player": "O",
+        "move": 4,
+        "board": "XOOOOXXXO"
+      }
+    ],
+    "move_count": 9,
+    "starting_player": "O"
+  },
+  {
+    "match_id": 2319,
+    "timestamp": "2026-12-12T01:02:32.374035+00:00",
+    "winner": "O",
+    "moves": [
+      {
+        "player": "X",
+        "move": 2,
+        "board": "__X______"
+      },
+      {
+        "player": "O",
+        "move": 8,
+        "board": "__X_____O"
+      },
+      {
+        "player": "X",
+        "move": 6,
+        "board": "__X___X_O"
+      },
+      {
+        "player": "O",
+        "move": 4,
+        "board": "__X_O_X_O"
+      },
+      {
+        "player": "X",
+        "move": 3,
+        "board": "__XXO_X_O"
+      },
+      {
+        "player": "O",
+        "move": 0,
+        "board": "O_XXO_X_O"
+      }
+    ],
+    "move_count": 6,
+    "starting_player": "X"
+  },
+  {
+    "match_id": 2320,
+    "timestamp": "2026-12-12T01:02:32.374097+00:00",
+    "winner": "O",
+    "moves": [
+      {
+        "player": "O",
+        "move": 0,
+        "board": "O________"
+      },
+      {
+        "player": "X",
+        "move": 4,
+        "board": "O___X____"
+      },
+      {
+        "player": "O",
+        "move": 7,
+        "board": "O___X__O_"
+      },
+      {
+        "player": "X",
+        "move": 3,
+        "board": "O__XX__O_"
+      },
+      {
+        "player": "O",
+        "move": 6,
+        "board": "O__XX_OO_"
+      },
+      {
+        "player": "X",
+        "move": 1,
+        "board": "OX_XX_OO_"
+      },
+      {
+        "player": "O",
+        "move": 8,
+        "board": "OX_XX_OOO"
+      }
+    ],
+    "move_count": 7,
+    "starting_player": "O"
+  },
+  {
+    "match_id": 2321,
+    "timestamp": "2026-12-12T01:02:32.374145+00:00",
+    "winner": "X",
+    "moves": [
+      {
+        "player": "X",
+        "move": 4,
+        "board": "____X____"
+      },
+      {
+        "player": "O",
+        "move": 6,
+        "board": "____X_O__"
+      },
+      {
+        "player": "X",
+        "move": 5,
+        "board": "____XXO__"
+      },
+      {
+        "player": "O",
+        "move": 0,
+        "board": "O___XXO__"
+      },
+      {
+        "player": "X",
+        "move": 3,
+        "board": "O__XXXO__"
+      }
+    ],
+    "move_count": 5,
+    "starting_player": "X"
+  },
+  {
+    "match_id": 2322,
+    "timestamp": "2026-12-12T01:02:32.374231+00:00",
+    "winner": "draw",
+    "moves": [
+      {
+        "player": "O",
+        "move": 8,
+        "board": "________O"
+      },
+      {
+        "player": "X",
+        "move": 0,
+        "board": "X_______O"
+      },
+      {
+        "player": "O",
+        "move": 1,
+        "board": "XO______O"
+      },
+      {
+        "player": "X",
+        "move": 6,
+        "board": "XO____X_O"
+      },
+      {
+        "player": "O",
+        "move": 2,
+        "board": "XOO___X_O"
+      },
+      {
+        "player": "X",
+        "move": 4,
+        "board": "XOO_X_X_O"
+      },
+      {
+        "player": "O",
+        "move": 7,
+        "board": "XOO_X_XOO"
+      },
+      {
+        "player": "X",
+        "move": 5,
+        "board": "XOO_XXXOO"
+      },
+      {
+        "player": "O",
+        "move": 3,
+        "board": "XOOOXXXOO"
+      }
+    ],
+    "move_count": 9,
+    "starting_player": "O"
+  },
+  {
+    "match_id": 2323,
+    "timestamp": "2026-12-12T01:02:32.374311+00:00",
+    "winner": "draw",
+    "moves": [
+      {
+        "player": "X",
+        "move": 4,
+        "board": "____X____"
+      },
+      {
+        "player": "O",
+        "move": 6,
+        "board": "____X_O__"
+      },
+      {
+        "player": "X",
+        "move": 3,
+        "board": "___XX_O__"
+      },
+      {
+        "player": "O",
+        "move": 1,
+        "board": "_O_XX_O__"
+      },
+      {
+        "player": "X",
+        "move": 8,
+        "board": "_O_XX_O_X"
+      },
+      {
+        "player": "O",
+        "move": 5,
+        "board": "_O_XXOO_X"
+      },
+      {
+        "player": "X",
+        "move": 2,
+        "board": "_OXXXOO_X"
+      },
+      {
+        "player": "O",
+        "move": 0,
+        "board": "OOXXXOO_X"
+      },
+      {
+        "player": "X",
+        "move": 7,
+        "board": "OOXXXOOXX"
+      }
+    ],
+    "move_count": 9,
+    "starting_player": "X"
+  },
+  {
+    "match_id": 2324,
+    "timestamp": "2026-12-12T01:02:32.374394+00:00",
+    "winner": "draw",
+    "moves": [
+      {
+        "player": "O",
+        "move": 8,
+        "board": "________O"
+      },
+      {
+        "player": "X",
+        "move": 0,
+        "board": "X_______O"
+      },
+      {
+        "player": "O",
+        "move": 1,
+        "board": "XO______O"
+      },
+      {
+        "player": "X",
+        "move": 6,
+        "board": "XO____X_O"
+      },
+      {
+        "player": "O",
+        "move": 3,
+        "board": "XO_O__X_O"
+      },
+      {
+        "player": "X",
+        "move": 5,
+        "board": "XO_O_XX_O"
+      },
+      {
+        "player": "O",
+        "move": 2,
+        "board": "XOOO_XX_O"
+      },
+      {
+        "player": "X",
+        "move": 4,
+        "board": "XOOOXXX_O"
+      },
+      {
+        "player": "O",
+        "move": 7,
+        "board": "XOOOXXXOO"
+      }
+    ],
+    "move_count": 9,
+    "starting_player": "O"
+  },
+  {
+    "match_id": 2325,
+    "timestamp": "2026-12-12T01:02:32.374440+00:00",
+    "winner": "X",
+    "moves": [
+      {
+        "player": "X",
+        "move": 4,
+        "board": "____X____"
+      },
+      {
+        "player": "O",
+        "move": 6,
+        "board": "____X_O__"
+      },
+      {
+        "player": "X",
+        "move": 3,
+        "board": "___XX_O__"
+      },
+      {
+        "player": "O",
+        "move": 1,
+        "board": "_O_XX_O__"
+      },
+      {
+        "player": "X",
+        "move": 5,
+        "board": "_O_XXXO__"
+      }
+    ],
+    "move_count": 5,
+    "starting_player": "X"
+  },
+  {
+    "match_id": 2326,
+    "timestamp": "2026-12-12T01:02:32.374512+00:00",
+    "winner": "O",
+    "moves": [
+      {
+        "player": "O",
+        "move": 8,
+        "board": "________O"
+      },
+      {
+        "player": "X",
+        "move": 0,
+        "board": "X_______O"
+      },
+      {
+        "player": "O",
+        "move": 5,
+        "board": "X____O__O"
+      },
+      {
+        "player": "X",
+        "move": 6,
+        "board": "X____OX_O"
+      },
+      {
+        "player": "O",
+        "move": 3,
+        "board": "X__O_OX_O"
+      },
+      {
+        "player": "X",
+        "move": 7,
+        "board": "X__O_OXXO"
+      },
+      {
+        "player": "O",
+        "move": 4,
+        "board": "X__OOOXXO"
+      }
+    ],
+    "move_count": 7,
+    "starting_player": "O"
+  },
+  {
+    "match_id": 2327,
+    "timestamp": "2026-12-12T01:02:32.374580+00:00",
+    "winner": "X",
+    "moves": [
+      {
+        "player": "X",
+        "move": 7,
+        "board": "_______X_"
+      },
+      {
+        "player": "O",
+        "move": 4,
+        "board": "____O__X_"
+      },
+      {
+        "player": "X",
+        "move": 0,
+        "board": "X___O__X_"
+      },
+      {
+        "player": "O",
+        "move": 2,
+        "board": "X_O_O__X_"
+      },
+      {
+        "player": "X",
+        "move": 6,
+        "board": "X_O_O_XX_"
+      },
+      {
+        "player": "O",
+        "move": 3,
+        "board": "X_OOO_XX_"
+      },
+      {
+        "player": "X",
+        "move": 8,
+        "board": "X_OOO_XXX"
+      }
+    ],
+    "move_count": 7,
+    "starting_player": "X"
+  },
+  {
+    "match_id": 2328,
+    "timestamp": "2026-12-12T01:02:32.374667+00:00",
+    "winner": "draw",
+    "moves": [
+      {
+        "player": "O",
+        "move": 8,
+        "board": "________O"
+      },
+      {
+        "player": "X",
+        "move": 0,
+        "board": "X_______O"
+      },
+      {
+        "player": "O",
+        "move": 1,
+        "board": "XO______O"
+      },
+      {
+        "player": "X",
+        "move": 6,
+        "board": "XO____X_O"
+      },
+      {
+        "player": "O",
+        "move": 3,
+        "board": "XO_O__X_O"
+      },
+      {
+        "player": "X",
+        "move": 5,
+        "board": "XO_O_XX_O"
+      },
+      {
+        "player": "O",
+        "move": 2,
+        "board": "XOOO_XX_O"
+      },
+      {
+        "player": "X",
+        "move": 7,
+        "board": "XOOO_XXXO"
+      },
+      {
+        "player": "O",
+        "move": 4,
+        "board": "XOOOOXXXO"
+      }
+    ],
+    "move_count": 9,
+    "starting_player": "O"
+  },
+  {
+    "match_id": 2329,
+    "timestamp": "2026-12-12T01:02:32.374714+00:00",
+    "winner": "X",
+    "moves": [
+      {
+        "player": "X",
+        "move": 4,
+        "board": "____X____"
+      },
+      {
+        "player": "O",
+        "move": 6,
+        "board": "____X_O__"
+      },
+      {
+        "player": "X",
+        "move": 3,
+        "board": "___XX_O__"
+      },
+      {
+        "player": "O",
+        "move": 1,
+        "board": "_O_XX_O__"
+      },
+      {
+        "player": "X",
+        "move": 5,
+        "board": "_O_XXXO__"
+      }
+    ],
+    "move_count": 5,
+    "starting_player": "X"
+  },
+  {
+    "match_id": 2330,
+    "timestamp": "2026-12-12T01:02:32.374796+00:00",
+    "winner": "draw",
+    "moves": [
+      {
+        "player": "O",
+        "move": 8,
+        "board": "________O"
+      },
+      {
+        "player": "X",
+        "move": 0,
+        "board": "X_______O"
+      },
+      {
+        "player": "O",
+        "move": 1,
+        "board": "XO______O"
+      },
+      {
+        "player": "X",
+        "move": 6,
+        "board": "XO____X_O"
+      },
+      {
+        "player": "O",
+        "move": 3,
+        "board": "XO_O__X_O"
+      },
+      {
+        "player": "X",
+        "move": 5,
+        "board": "XO_O_XX_O"
+      },
+      {
+        "player": "O",
+        "move": 2,
+        "board": "XOOO_XX_O"
+      },
+      {
+        "player": "X",
+        "move": 4,
+        "board": "XOOOXXX_O"
+      },
+      {
+        "player": "O",
+        "move": 7,
+        "board": "XOOOXXXOO"
+      }
+    ],
+    "move_count": 9,
+    "starting_player": "O"
+  },
+  {
+    "match_id": 2331,
+    "timestamp": "2026-12-12T01:02:32.374848+00:00",
+    "winner": "X",
+    "moves": [
+      {
+        "player": "X",
+        "move": 4,
+        "board": "____X____"
+      },
+      {
+        "player": "O",
+        "move": 6,
+        "board": "____X_O__"
+      },
+      {
+        "player": "X",
+        "move": 3,
+        "board": "___XX_O__"
+      },
+      {
+        "player": "O",
+        "move": 1,
+        "board": "_O_XX_O__"
+      },
+      {
+        "player": "X",
+        "move": 5,
+        "board": "_O_XXXO__"
+      }
+    ],
+    "move_count": 5,
+    "starting_player": "X"
+  },
+  {
+    "match_id": 2332,
+    "timestamp": "2026-12-12T01:02:32.374930+00:00",
+    "winner": "draw",
+    "moves": [
+      {
+        "player": "O",
+        "move": 8,
+        "board": "________O"
+      },
+      {
+        "player": "X",
+        "move": 0,
+        "board": "X_______O"
+      },
+      {
+        "player": "O",
+        "move": 1,
+        "board": "XO______O"
+      },
+      {
+        "player": "X",
+        "move": 2,
+        "board": "XOX_____O"
+      },
+      {
+        "player": "O",
+        "move": 3,
+        "board": "XOXO____O"
+      },
+      {
+        "player": "X",
+        "move": 7,
+        "board": "XOXO___XO"
+      },
+      {
+        "player": "O",
+        "move": 4,
+        "board": "XOXOO__XO"
+      },
+      {
+        "player": "X",
+        "move": 5,
+        "board": "XOXOOX_XO"
+      },
+      {
+        "player": "O",
+        "move": 6,
+        "board": "XOXOOXOXO"
+      }
+    ],
+    "move_count": 9,
+    "starting_player": "O"
+  },
+  {
+    "match_id": 2333,
+    "timestamp": "2026-12-12T01:02:32.375013+00:00",
+    "winner": "draw",
+    "moves": [
+      {
+        "player": "X",
+        "move": 4,
+        "board": "____X____"
+      },
+      {
+        "player": "O",
+        "move": 6,
+        "board": "____X_O__"
+      },
+      {
+        "player": "X",
+        "move": 3,
+        "board": "___XX_O__"
+      },
+      {
+        "player": "O",
+        "move": 0,
+        "board": "O__XX_O__"
+      },
+      {
+        "player": "X",
+        "move": 2,
+        "board": "O_XXX_O__"
+      },
+      {
+        "player": "O",
+        "move": 5,
+        "board": "O_XXXOO__"
+      },
+      {
+        "player": "X",
+        "move": 8,
+        "board": "O_XXXOO_X"
+      },
+      {
+        "player": "O",
+        "move": 1,
+        "board": "OOXXXOO_X"
+      },
+      {
+        "player": "X",
+        "move": 7,
+        "board": "OOXXXOOXX"
+      }
+    ],
+    "move_count": 9,
+    "starting_player": "X"
+  },
+  {
+    "match_id": 2334,
+    "timestamp": "2026-12-12T01:02:32.375085+00:00",
+    "winner": "O",
+    "moves": [
+      {
+        "player": "O",
+        "move": 8,
+        "board": "________O"
+      },
+      {
+        "player": "X",
+        "move": 0,
+        "board": "X_______O"
+      },
+      {
+        "player": "O",
+        "move": 7,
+        "board": "X______OO"
+      },
+      {
+        "player": "X",
+        "move": 6,
+        "board": "X_____XOO"
+      },
+      {
+        "player": "O",
+        "move": 2,
+        "board": "X_O___XOO"
+      },
+      {
+        "player": "X",
+        "move": 1,
+        "board": "XXO___XOO"
+      },
+      {
+        "player": "O",
+        "move": 5,
+        "board": "XXO__OXOO"
+      }
+    ],
+    "move_count": 7,
+    "starting_player": "O"
+  },
+  {
+    "match_id": 2335,
+    "timestamp": "2026-12-12T01:02:32.375169+00:00",
+    "winner": "draw",
+    "moves": [
+      {
+        "player": "X",
+        "move": 4,
+        "board": "____X____"
+      },
+      {
+        "player": "O",
+        "move": 6,
+        "board": "____X_O__"
+      },
+      {
+        "player": "X",
+        "move": 3,
+        "board": "___XX_O__"
+      },
+      {
+        "player": "O",
+        "move": 0,
+        "board": "O__XX_O__"
+      },
+      {
+        "player": "X",
+        "move": 2,
+        "board": "O_XXX_O__"
+      },
+      {
+        "player": "O",
+        "move": 5,
+        "board": "O_XXXOO__"
+      },
+      {
+        "player": "X",
+        "move": 8,
+        "board": "O_XXXOO_X"
+      },
+      {
+        "player": "O",
+        "move": 1,
+        "board": "OOXXXOO_X"
+      },
+      {
+        "player": "X",
+        "move": 7,
+        "board": "OOXXXOOXX"
+      }
+    ],
+    "move_count": 9,
+    "starting_player": "X"
+  },
+  {
+    "match_id": 2336,
+    "timestamp": "2026-12-12T01:02:32.375231+00:00",
+    "winner": "O",
+    "moves": [
+      {
+        "player": "O",
+        "move": 8,
+        "board": "________O"
+      },
+      {
+        "player": "X",
+        "move": 0,
+        "board": "X_______O"
+      },
+      {
+        "player": "O",
+        "move": 5,
+        "board": "X____O__O"
+      },
+      {
+        "player": "X",
+        "move": 6,
+        "board": "X____OX_O"
+      },
+      {
+        "player": "O",
+        "move": 3,
+        "board": "X__O_OX_O"
+      },
+      {
+        "player": "X",
+        "move": 1,
+        "board": "XX_O_OX_O"
+      },
+      {
+        "player": "O",
+        "move": 2,
+        "board": "XXOO_OX_O"
+      }
+    ],
+    "move_count": 7,
+    "starting_player": "O"
+  },
+  {
+    "match_id": 2337,
+    "timestamp": "2026-12-12T01:02:32.375318+00:00",
+    "winner": "draw",
+    "moves": [
+      {
+        "player": "X",
+        "move": 4,
+        "board": "____X____"
+      },
+      {
+        "player": "O",
+        "move": 6,
+        "board": "____X_O__"
+      },
+      {
+        "player": "X",
+        "move": 3,
+        "board": "___XX_O__"
+      },
+      {
+        "player": "O",
+        "move": 0,
+        "board": "O__XX_O__"
+      },
+      {
+        "player": "X",
+        "move": 2,
+        "board": "O_XXX_O__"
+      },
+      {
+        "player": "O",
+        "move": 5,
+        "board": "O_XXXOO__"
+      },
+      {
+        "player": "X",
+        "move": 8,
+        "board": "O_XXXOO_X"
+      },
+      {
+        "player": "O",
+        "move": 1,
+        "board": "OOXXXOO_X"
+      },
+      {
+        "player": "X",
+        "move": 7,
+        "board": "OOXXXOOXX"
+      }
+    ],
+    "move_count": 9,
+    "starting_player": "X"
+  },
+  {
+    "match_id": 2338,
+    "timestamp": "2026-12-12T01:02:32.375385+00:00",
+    "winner": "X",
+    "moves": [
+      {
+        "player": "O",
+        "move": 8,
+        "board": "________O"
+      },
+      {
+        "player": "X",
+        "move": 5,
+        "board": "_____X__O"
+      },
+      {
+        "player": "O",
+        "move": 7,
+        "board": "_____X_OO"
+      },
+      {
+        "player": "X",
+        "move": 4,
+        "board": "____XX_OO"
+      },
+      {
+        "player": "O",
+        "move": 1,
+        "board": "_O__XX_OO"
+      },
+      {
+        "player": "X",
+        "move": 2,
+        "board": "_OX_XX_OO"
+      },
+      {
+        "player": "O",
+        "move": 0,
+        "board": "OOX_XX_OO"
+      },
+      {
+        "player": "X",
+        "move": 3,
+        "board": "OOXXXX_OO"
+      }
+    ],
+    "move_count": 8,
+    "starting_player": "O"
+  },
+  {
+    "match_id": 2339,
+    "timestamp": "2026-12-12T01:02:32.375466+00:00",
+    "winner": "draw",
+    "moves": [
+      {
+        "player": "X",
+        "move": 4,
+        "board": "____X____"
+      },
+      {
+        "player": "O",
+        "move": 0,
+        "board": "O___X____"
+      },
+      {
+        "player": "X",
+        "move": 1,
+        "board": "OX__X____"
+      },
+      {
+        "player": "O",
+        "move": 7,
+        "board": "OX__X__O_"
+      },
+      {
+        "player": "X",
+        "move": 8,
+        "board": "OX__X__OX"
+      },
+      {
+        "player": "O",
+        "move": 6,
+        "board": "OX__X_OOX"
+      },
+      {
+        "player": "X",
+        "move": 3,
+        "board": "OX_XX_OOX"
+      },
+      {
+        "player": "O",
+        "move": 5,
+        "board": "OX_XXOOOX"
+      },
+      {
+        "player": "X",
+        "move": 2,
+        "board": "OXXXXOOOX"
+      }
+    ],
+    "move_count": 9,
+    "starting_player": "X"
+  },
+  {
+    "match_id": 2340,
+    "timestamp": "2026-12-12T01:02:32.375550+00:00",
+    "winner": "X",
+    "moves": [
+      {
+        "player": "O",
+        "move": 8,
+        "board": "________O"
+      },
+      {
+        "player": "X",
+        "move": 5,
+        "board": "_____X__O"
+      },
+      {
+        "player": "O",
+        "move": 7,
+        "board": "_____X_OO"
+      },
+      {
+        "player": "X",
+        "move": 4,
+        "board": "____XX_OO"
+      },
+      {
+        "player": "O",
+        "move": 2,
+        "board": "__O_XX_OO"
+      },
+      {
+        "player": "X",
+        "move": 3,
+        "board": "__OXXX_OO"
+      }
+    ],
+    "move_count": 6,
+    "starting_player": "O"
+  },
+  {
+    "match_id": 2341,
+    "timestamp": "2026-12-12T01:02:32.375633+00:00",
+    "winner": "draw",
+    "moves": [
+      {
+        "player": "X",
+        "move": 4,
+        "board": "____X____"
+      },
+      {
+        "player": "O",
+        "move": 6,
+        "board": "____X_O__"
+      },
+      {
+        "player": "X",
+        "move": 0,
+        "board": "X___X_O__"
+      },
+      {
+        "player": "O",
+        "move": 8,
+        "board": "X___X_O_O"
+      },
+      {
+        "player": "X",
+        "move": 5,
+        "board": "X___XXO_O"
+      },
+      {
+        "player": "O",
+        "move": 3,
+        "board": "X__OXXO_O"
+      },
+      {
+        "player": "X",
+        "move": 2,
+        "board": "X_XOXXO_O"
+      },
+      {
+        "player": "O",
+        "move": 1,
+        "board": "XOXOXXO_O"
+      },
+      {
+        "player": "X",
+        "move": 7,
+        "board": "XOXOXXOXO"
+      }
+    ],
+    "move_count": 9,
+    "starting_player": "X"
+  },
+  {
+    "match_id": 2342,
+    "timestamp": "2026-12-12T01:02:32.375700+00:00",
+    "winner": "X",
+    "moves": [
+      {
+        "player": "O",
+        "move": 8,
+        "board": "________O"
+      },
+      {
+        "player": "X",
+        "move": 5,
+        "board": "_____X__O"
+      },
+      {
+        "player": "O",
+        "move": 1,
+        "board": "_O___X__O"
+      },
+      {
+        "player": "X",
+        "move": 4,
+        "board": "_O__XX__O"
+      },
+      {
+        "player": "O",
+        "move": 7,
+        "board": "_O__XX_OO"
+      },
+      {
+        "player": "X",
+        "move": 2,
+        "board": "_OX_XX_OO"
+      },
+      {
+        "player": "O",
+        "move": 3,
+        "board": "_OXOXX_OO"
+      },
+      {
+        "player": "X",
+        "move": 6,
+        "board": "_OXOXXXOO"
+      }
+    ],
+    "move_count": 8,
+    "starting_player": "O"
+  },
+  {
+    "match_id": 2343,
+    "timestamp": "2026-12-12T01:02:32.375787+00:00",
+    "winner": "draw",
+    "moves": [
+      {
+        "player": "X",
+        "move": 4,
+        "board": "____X____"
+      },
+      {
+        "player": "O",
+        "move": 6,
+        "board": "____X_O__"
+      },
+      {
+        "player": "X",
+        "move": 3,
+        "board": "___XX_O__"
+      },
+      {
+        "player": "O",
+        "move": 0,
+        "board": "O__XX_O__"
+      },
+      {
+        "player": "X",
+        "move": 2,
+        "board": "O_XXX_O__"
+      },
+      {
+        "player": "O",
+        "move": 5,
+        "board": "O_XXXOO__"
+      },
+      {
+        "player": "X",
+        "move": 8,
+        "board": "O_XXXOO_X"
+      },
+      {
+        "player": "O",
+        "move": 1,
+        "board": "OOXXXOO_X"
+      },
+      {
+        "player": "X",
+        "move": 7,
+        "board": "OOXXXOOXX"
+      }
+    ],
+    "move_count": 9,
+    "starting_player": "X"
+  },
+  {
+    "match_id": 2344,
+    "timestamp": "2026-12-12T01:02:32.375869+00:00",
+    "winner": "draw",
+    "moves": [
+      {
+        "player": "O",
+        "move": 4,
+        "board": "____O____"
+      },
+      {
+        "player": "X",
+        "move": 7,
+        "board": "____O__X_"
+      },
+      {
+        "player": "O",
+        "move": 8,
+        "board": "____O__XO"
+      },
+      {
+        "player": "X",
+        "move": 0,
+        "board": "X___O__XO"
+      },
+      {
+        "player": "O",
+        "move": 3,
+        "board": "X__OO__XO"
+      },
+      {
+        "player": "X",
+        "move": 6,
+        "board": "X__OO_XXO"
+      },
+      {
+        "player": "O",
+        "move": 1,
+        "board": "XO_OO_XXO"
+      },
+      {
+        "player": "X",
+        "move": 5,
+        "board": "XO_OOXXXO"
+      },
+      {
+        "player": "O",
+        "move": 2,
+        "board": "XOOOOXXXO"
+      }
+    ],
+    "move_count": 9,
+    "starting_player": "O"
+  },
+  {
+    "match_id": 2345,
+    "timestamp": "2026-12-12T01:02:32.375957+00:00",
+    "winner": "draw",
+    "moves": [
+      {
+        "player": "X",
+        "move": 4,
+        "board": "____X____"
+      },
+      {
+        "player": "O",
+        "move": 6,
+        "board": "____X_O__"
+      },
+      {
+        "player": "X",
+        "move": 3,
+        "board": "___XX_O__"
+      },
+      {
+        "player": "O",
+        "move": 0,
+        "board": "O__XX_O__"
+      },
+      {
+        "player": "X",
+        "move": 2,
+        "board": "O_XXX_O__"
+      },
+      {
+        "player": "O",
+        "move": 5,
+        "board": "O_XXXOO__"
+      },
+      {
+        "player": "X",
+        "move": 8,
+        "board": "O_XXXOO_X"
+      },
+      {
+        "player": "O",
+        "move": 1,
+        "board": "OOXXXOO_X"
+      },
+      {
+        "player": "X",
+        "move": 7,
+        "board": "OOXXXOOXX"
+      }
+    ],
+    "move_count": 9,
+    "starting_player": "X"
+  },
+  {
+    "match_id": 2346,
+    "timestamp": "2026-12-12T01:02:32.376040+00:00",
+    "winner": "draw",
+    "moves": [
+      {
+        "player": "O",
+        "move": 4,
+        "board": "____O____"
+      },
+      {
+        "player": "X",
+        "move": 7,
+        "board": "____O__X_"
+      },
+      {
+        "player": "O",
+        "move": 8,
+        "board": "____O__XO"
+      },
+      {
+        "player": "X",
+        "move": 0,
+        "board": "X___O__XO"
+      },
+      {
+        "player": "O",
+        "move": 3,
+        "board": "X__OO__XO"
+      },
+      {
+        "player": "X",
+        "move": 2,
+        "board": "X_XOO__XO"
+      },
+      {
+        "player": "O",
+        "move": 1,
+        "board": "XOXOO__XO"
+      },
+      {
+        "player": "X",
+        "move": 5,
+        "board": "XOXOOX_XO"
+      },
+      {
+        "player": "O",
+        "move": 6,
+        "board": "XOXOOXOXO"
+      }
+    ],
+    "move_count": 9,
+    "starting_player": "O"
+  },
+  {
+    "match_id": 2347,
+    "timestamp": "2026-12-12T01:02:32.376122+00:00",
+    "winner": "draw",
+    "moves": [
+      {
+        "player": "X",
+        "move": 4,
+        "board": "____X____"
+      },
+      {
+        "player": "O",
+        "move": 6,
+        "board": "____X_O__"
+      },
+      {
+        "player": "X",
+        "move": 3,
+        "board": "___XX_O__"
+      },
+      {
+        "player": "O",
+        "move": 0,
+        "board": "O__XX_O__"
+      },
+      {
+        "player": "X",
+        "move": 2,
+        "board": "O_XXX_O__"
+      },
+      {
+        "player": "O",
+        "move": 5,
+        "board": "O_XXXOO__"
+      },
+      {
+        "player": "X",
+        "move": 8,
+        "board": "O_XXXOO_X"
+      },
+      {
+        "player": "O",
+        "move": 1,
+        "board": "OOXXXOO_X"
+      },
+      {
+        "player": "X",
+        "move": 7,
+        "board": "OOXXXOOXX"
+      }
+    ],
+    "move_count": 9,
+    "starting_player": "X"
+  },
+  {
+    "match_id": 2348,
+    "timestamp": "2026-12-12T01:02:32.376183+00:00",
+    "winner": "O",
+    "moves": [
+      {
+        "player": "O",
+        "move": 4,
+        "board": "____O____"
+      },
+      {
+        "player": "X",
+        "move": 7,
+        "board": "____O__X_"
+      },
+      {
+        "player": "O",
+        "move": 8,
+        "board": "____O__XO"
+      },
+      {
+        "player": "X",
+        "move": 1,
+        "board": "_X__O__XO"
+      },
+      {
+        "player": "O",
+        "move": 3,
+        "board": "_X_OO__XO"
+      },
+      {
+        "player": "X",
+        "move": 6,
+        "board": "_X_OO_XXO"
+      },
+      {
+        "player": "O",
+        "move": 5,
+        "board": "_X_OOOXXO"
+      }
+    ],
+    "move_count": 7,
+    "starting_player": "O"
+  },
+  {
+    "match_id": 2349,
+    "timestamp": "2026-12-12T01:02:32.376266+00:00",
+    "winner": "draw",
+    "moves": [
+      {
+        "player": "X",
+        "move": 4,
+        "board": "____X____"
+      },
+      {
+        "player": "O",
+        "move": 6,
+        "board": "____X_O__"
+      },
+      {
+        "player": "X",
+        "move": 3,
+        "board": "___XX_O__"
+      },
+      {
+        "player": "O",
+        "move": 0,
+        "board": "O__XX_O__"
+      },
+      {
+        "player": "X",
+        "move": 2,
+        "board": "O_XXX_O__"
+      },
+      {
+        "player": "O",
+        "move": 5,
+        "board": "O_XXXOO__"
+      },
+      {
+        "player": "X",
+        "move": 8,
+        "board": "O_XXXOO_X"
+      },
+      {
+        "player": "O",
+        "move": 7,
+        "board": "O_XXXOOOX"
+      },
+      {
+        "player": "X",
+        "move": 1,
+        "board": "OXXXXOOOX"
+      }
+    ],
+    "move_count": 9,
+    "starting_player": "X"
+  },
+  {
+    "match_id": 2350,
+    "timestamp": "2026-12-12T01:02:32.376336+00:00",
+    "winner": "X",
+    "moves": [
+      {
+        "player": "O",
+        "move": 4,
+        "board": "____O____"
+      },
+      {
+        "player": "X",
+        "move": 7,
+        "board": "____O__X_"
+      },
+      {
+        "player": "O",
+        "move": 8,
+        "board": "____O__XO"
+      },
+      {
+        "player": "X",
+        "move": 0,
+        "board": "X___O__XO"
+      },
+      {
+        "player": "O",
+        "move": 3,
+        "board": "X__OO__XO"
+      },
+      {
+        "player": "X",
+        "move": 2,
+        "board": "X_XOO__XO"
+      },
+      {
+        "player": "O",
+        "move": 6,
+        "board": "X_XOO_OXO"
+      },
+      {
+        "player": "X",
+        "move": 1,
+        "board": "XXXOO_OXO"
+      }
+    ],
+    "move_count": 8,
+    "starting_player": "O"
   }
 ]
